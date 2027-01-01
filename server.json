@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tek123168/mcp-edi856check",
+  "title": "EDI856Check X12 856 & SSCC-18 Validator",
+  "description": "Local stdio MCP validator for X12 856 ASNs (Walmart SQEP, KeHE, UNFI) and GS1 SSCC-18 check digits.",
+  "version": "1.0.0",
+  "websiteUrl": "https://edi856check.com/",
+  "repository": {
+    "url": "https://github.com/tek123168/mcp-edi856check",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "mcp-edi856check",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

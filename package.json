@@ -1,0 +1,46 @@
+{
+  "name": "mcp-edi856check",
+  "version": "1.0.0",
+  "mcpName": "io.github.tek123168/mcp-edi856check",
+  "description": "Deterministic local stdio MCP server for ANSI X12 856 ASN and GS1 SSCC-18 Mod-10 validation.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "mcp-edi856check": "./bin/server.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "server.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/server.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "homepage": "https://edi856check.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tek123168/mcp-edi856check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tek123168/mcp-edi856check/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "edi",
+    "x12",
+    "x12-856",
+    "asn",
+    "sscc-18",
+    "gs1-128",
+    "walmart-sqep",
+    "kehe",
+    "unfi"
+  ]
+}
